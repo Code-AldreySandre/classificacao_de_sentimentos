@@ -1,0 +1,30 @@
+# --- Python & Bytecode ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environments (Essencial) ---
+# Ignora a pasta onde as bibliotecas estão instaladas
+.venv/
+venv/
+env/
+
+# --- Jupyter Notebooks ---
+# Ignora os checkpoints automáticos (backups) do Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# --- VS Code & Editores ---
+# Ignora configurações locais do editor que não devem ser compartilhadas
+.vscode/
+.idea/
+*.swp
+
+# --- Sistema Operacional ---
+.DS_Store
+Thumbs.db
+
+# --- Projeto: NLP & Modelos ---
+
+Models/modelo_final/
+
